@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Neri the Cat Pomodoro</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <h1>Neri the Cat 🐾</h1>
+      <div class="session-badge" id="session-badge" aria-live="polite">WORK</div>
+
+      <div class="timer-ring-wrapper" role="timer" aria-label="Pomodoro timer">
+        <svg class="ring-svg" viewBox="0 0 300 300" aria-hidden="true">
+          <circle class="ring-track" cx="150" cy="150" r="120" />
+          <circle class="ring-progress" id="ring-progress" cx="150" cy="150" r="120" />
+        </svg>
+        <div class="timer-display">
+          <span id="minutes">25</span>:<span id="seconds">00</span>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="btn-start" id="btn-start" aria-label="Start timer">🐾 Start</button>
+        <button class="btn-reset" id="btn-reset" aria-label="Reset timer">↺ Reset</button>
+      </div>
+
+      <div class="pomodoro-count" aria-label="Completed pomodoros" id="count-display">🍅 × 0</div>
+      <div class="app-message" id="app-message">Meow to begin 🐱</div>
+      <div class="keyboard-hint">Space to pause · R to reset</div>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
